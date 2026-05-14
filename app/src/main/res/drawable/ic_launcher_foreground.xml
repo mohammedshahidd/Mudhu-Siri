@@ -1,0 +1,37 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108"
+    android:tint="#FFFFFF">
+    <!-- Honeycomb hexagon shape -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,25L72,36L72,58L54,69L36,58L36,36Z" />
+    <!-- Inner hexagon -->
+    <path
+        android:fillColor="#F9A825"
+        android:pathData="M54,32L66,39.5L66,54.5L54,62L42,54.5L42,39.5Z" />
+    <!-- Bee body -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M54,42 m-4,0 a4,6 0 1,0 8,0 a4,6 0 1,0 -8,0" />
+    <!-- Bee stripes -->
+    <path
+        android:fillColor="#F9A825"
+        android:pathData="M50,42L58,42L58,44L50,44Z" />
+    <path
+        android:fillColor="#F9A825"
+        android:pathData="M50,46L58,46L58,48L50,48Z" />
+    <!-- Wings -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#212121"
+        android:strokeWidth="0.5"
+        android:pathData="M49,40 Q45,35 48,38" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#212121"
+        android:strokeWidth="0.5"
+        android:pathData="M59,40 Q63,35 60,38" />
+</vector>

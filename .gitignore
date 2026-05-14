@@ -1,0 +1,51 @@
+*.iml
+.gradle
+/local.properties
+/.idea/
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Android Studio Navigation editor temp files
+.navigation/
+
+# Captures
+captures/
+
+# External native build folder generated in Android Studio 2.2 and later
+.externalNativeBuild
+.cxx/
+
+# Keystore files
+# Uncomment the following lines if you do not want to check your keystore files in.
+*.jks
+*.keystore
+key
+
+# Google Services (e.g. APIs or Firebase)
+google-services.json
+
+# Android Profiler
+*.hprof
+
+# APKs and bundles
+*.apk
+*.ap_
+*.aab
+
+# dex files
+*.dex
+
+# Java class files
+*.class
+
+# Log Files
+*.log
+
+# app build
+app/build/
+app/release/
+app/debug/
